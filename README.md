@@ -5,7 +5,7 @@ every run is in `runs/` as a FrameTee project (.tasp).
 
 | Level | Normal | Acro | Ghost | Hog | Ultra | Acrohog | Agile Soul | Thunder Phantom |
 |---|---|---|---|---|---|---|---|---|
-| Desert 1 | [6.850](runs/Desert%201/Normal%20-%206.850%20-%20spook_lol.tasp) spook_lol |  |  |  |  |  |  |  |
+| Desert 1 | [6.850](runs/Desert%201/Normal%20-%206.850%20-%20spook_lol.tasp) spook_lol |  | [6.500](runs/Desert%201/Ghost%20-%206.500%20-%20spook_lol.tasp) spook_lol |  | [4.367](runs/Desert%201/Ultra%20-%204.367%20-%20spook_lol.tasp) spook_lol |  | [6.350](runs/Desert%201/Agile%20Soul%20-%206.350%20-%20spook_lol.tasp) spook_lol |  |
 | Desert 2 |  |  | [8.183](runs/Desert%202/Ghost%20-%208.183%20-%20spook_lol.tasp) spook_lol |  |  | [8.217](runs/Desert%202/Acrohog%20-%208.217%20-%20spook_lol.tasp) spook_lol |  |  |
 | Desert 5 | [8.667](runs/Desert%205/Normal%20-%208.667%20-%20spook_lol.tasp) spook_lol | [7.400](runs/Desert%205/Acro%20-%207.400%20-%20spook_lol.tasp) spook_lol | [7.550](runs/Desert%205/Ghost%20-%207.550%20-%20spook_lol.tasp) spook_lol | [8.267](runs/Desert%205/Hog%20-%208.267%20-%20spook_lol.tasp) spook_lol | [4.667](runs/Desert%205/Ultra%20-%204.667%20-%20spook_lol.tasp) spook_lol | [7.483](runs/Desert%205/Acrohog%20-%207.483%20-%20spook_lol.tasp) spook_lol | [6.783](runs/Desert%205/Agile%20Soul%20-%206.783%20-%20spook_lol.tasp) spook_lol | [5.017](runs/Desert%205/Thunder%20Phantom%20-%205.017%20-%20spook_lol.tasp) spook_lol |
 | Desert 6 | [13.717](runs/Desert%206/Normal%20-%2013.717%20-%20spook_lol.tasp) spook_lol |  |  |  |  |  |  |  |
@@ -31,6 +31,7 @@ every run is in `runs/` as a FrameTee project (.tasp).
 | Arctic 2-5 |  |  |  |  | [4.733](runs/Arctic%202-5/Ultra%20-%204.733%20-%20spook_lol.tasp) spook_lol |  |  |  |
 | Arctic 2-6 |  |  |  |  | [5.183](runs/Arctic%202-6/Ultra%20-%205.183%20-%20spook_lol.tasp) spook_lol |  |  |  |
 | Arctic 2-7 |  |  |  |  |  |  |  | [3.417](runs/Arctic%202-7/Thunder%20Phantom%20-%203.417%20-%20spook_lol.tasp) spook_lol |
+| Arctic 2-8 |  |  |  |  |  |  | [11.817](runs/Arctic%202-8/Agile%20Soul%20-%2011.817%20-%20spook_lol.tasp) spook_lol |  |
 | Dunes 2-1 |  |  |  |  | [8.867](runs/Dunes%202-1/Ultra%20-%208.867%20-%20spook_lol.tasp) spook_lol |  |  |  |
 | Dunes 2-2 |  | [9.900](runs/Dunes%202-2/Acro%20-%209.900%20-%20spook_lol.tasp) spook_lol |  |  | [7.300](runs/Dunes%202-2/Ultra%20-%207.300%20-%20spook_lol.tasp) spook_lol |  |  |  |
 | Dunes 2-5 |  |  |  |  | [7.567](runs/Dunes%202-5/Ultra%20-%207.567%20-%20spook_lol.tasp) spook_lol |  |  |  |
