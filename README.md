@@ -41,6 +41,7 @@ every run is in `runs/` as a FrameTee project (.tasp).
 | Savanna 2-1 |  |  |  |  | [3.950](runs/Savanna%202-1/Ultra%20-%203.950%20-%20spook_lol.tasp) spook_lol |  |  |  |
 | Savanna 2-4 | [10.267](runs/Savanna%202-4/Normal%20-%2010.267%20-%20spook_lol.tasp) spook_lol |  |  | [11.467](runs/Savanna%202-4/Hog%20-%2011.467%20-%20spook_lol.tasp) spook_lol |  |  |  |  |
 | Savanna 2-6 | [1.300](runs/Savanna%202-6/Normal%20-%201.300%20-%20spook_lol.tasp) spook_lol |  |  |  |  |  |  |  |
+| Holiday 3 |  |  |  |  | [6.317](runs/Holiday%203/Ultra%20-%206.317%20-%20spook_lol.tasp) spook_lol |  |  |  |
 | Holiday 5 |  | [6.733](runs/Holiday%205/Acro%20-%206.733%20-%20spook_lol.tasp) spook_lol |  |  |  |  |  |  |
 | Holiday 2-2 |  |  |  |  | [3.833](runs/Holiday%202-2/Ultra%20-%203.833%20-%20spook_lol.tasp) spook_lol |  |  |  |
 | Holiday 2-3 |  |  |  |  |  |  | [6.833](runs/Holiday%202-3/Agile%20Soul%20-%206.833%20-%20spook_lol.tasp) spook_lol |  |
@@ -55,14 +56,19 @@ every run is in `runs/` as a FrameTee project (.tasp).
 | Holiday 3-1 |  |  |  |  |  | [12.650](runs/Holiday%203-1/Acrohog%20-%2012.650%20-%20spook_lol.tasp) spook_lol |  |  |
 | Holiday 3-6 |  |  |  | [6.467](runs/Holiday%203-6/Hog%20-%206.467%20-%20spook_lol.tasp) spook_lol | [4.167](runs/Holiday%203-6/Ultra%20-%204.167%20-%20spook_lol.tasp) spook_lol |  |  |  |
 | Holiday 3-7 | [10.517](runs/Holiday%203-7/Normal%20-%2010.517%20-%20spook_lol.tasp) spook_lol |  |  |  |  |  |  |  |
+| Easter 5 |  |  |  |  | [6.917](runs/Easter%205/Ultra%20-%206.917%20-%20spook_lol.tasp) spook_lol |  |  |  |
 | Easter 6 |  | [5.467](runs/Easter%206/Acro%20-%205.467%20-%20spook_lol.tasp) spook_lol |  |  |  |  |  |  |
 | Easter 8 |  |  |  |  | [2.833](runs/Easter%208/Ultra%20-%202.833%20-%20spook_lol.tasp) spook_lol |  |  |  |
 | Holiday 4-1 |  |  |  |  | [5.283](runs/Holiday%204-1/Ultra%20-%205.283%20-%20spook_lol.tasp) spook_lol |  |  |  |
 | Bike Bowl 2 | [8.500](runs/Bike%20Bowl%202/Normal%20-%208.500%20-%20spook_lol.tasp) spook_lol |  |  |  |  |  |  |  |
+| 4th of July 2 |  |  |  |  | [5.000](runs/4th%20of%20July%202/Ultra%20-%205.000%20-%20spook_lol.tasp) spook_lol |  |  |  |
 | 4th of July 3 |  |  |  |  | [5.383](runs/4th%20of%20July%203/Ultra%20-%205.383%20-%20spook_lol.tasp) spook_lol |  |  |  |
 | 4th of July 5 |  |  | [5.367](runs/4th%20of%20July%205/Ghost%20-%205.367%20-%20spook_lol.tasp) spook_lol |  |  |  |  |  |
 | 4th of July 7 |  |  |  |  | [5.533](runs/4th%20of%20July%207/Ultra%20-%205.533%20-%20spook_lol.tasp) spook_lol |  |  |  |
 | Christmas 1 |  |  |  |  | [4.433](runs/Christmas%201/Ultra%20-%204.433%20-%20spook_lol.tasp) spook_lol |  |  |  |
+| Christmas 5 |  |  |  |  | [4.300](runs/Christmas%205/Ultra%20-%204.300%20-%20spook_lol.tasp) spook_lol |  |  |  |
+| Christmas 6 |  |  |  |  | [5.883](runs/Christmas%206/Ultra%20-%205.883%20-%20spook_lol.tasp) spook_lol |  |  |  |
+| Christmas 8 |  |  |  |  | [4.300](runs/Christmas%208/Ultra%20-%204.300%20-%20spook_lol.tasp) spook_lol |  |  |  |
 | Desert 3-3 |  |  |  |  | [5.700](runs/Desert%203-3/Ultra%20-%205.700%20-%20spook_lol.tasp) spook_lol |  |  |  |
 | Arctic 3-1 |  |  |  |  | [4.567](runs/Arctic%203-1/Ultra%20-%204.567%20-%20spook_lol.tasp) spook_lol |  |  |  |
 | Arctic 3-4 |  |  | [12.133](runs/Arctic%203-4/Ghost%20-%2012.133%20-%20spook_lol.tasp) spook_lol |  |  |  |  |  |
