@@ -1,7 +1,9 @@
 # TAS_WR_SHEET
 
-TAS world record ghosts for TAS_WR_SHEET.apk. The app downloads `ghosts.pack`;
-every run is in `runs/` as a FrameTee project (.tasp).
+Files to convert to bike race replays in [TAS_WR_SHEET.apk](https://drive.google.com/file/d/1JHd4i_VhIHq2kmySiZcf47UMbV6sW0Mq/view). 
+The app downloads `ghosts.pack`. 
+Every run is in `runs/` as a FrameTee project (.tasp).
+
 
 | Level | Normal | Acro | Ghost | Hog | Ultra | Acrohog | Agile Soul | Thunder Phantom |
 |---|---|---|---|---|---|---|---|---|
